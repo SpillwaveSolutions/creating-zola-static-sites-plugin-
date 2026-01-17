@@ -1,0 +1,26 @@
+# Editors and OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node/JS
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Zola / static outputs
+public/
+.zola-cache/
+.sass-cache/
+
+# Env/Secrets
+.env
+.env.*
+*.pem

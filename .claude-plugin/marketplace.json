@@ -1,0 +1,31 @@
+{
+  "name": "creating-zola-static-sites-plugin",
+  "owner": {
+    "name": "Richard Hightower",
+    "email": "rick@spillwave.com"
+  },
+  "metadata": {
+    "description": "Build static sites with the Zola generator (Rust-based SSG)",
+    "version": "1.0.0",
+    "license": "MIT"
+  },
+  "plugins": [
+    {
+      "name": "creating-zola-static-sites",
+      "description": "Build static sites with the Zola generator (Rust-based SSG). Handles project initialization, config.toml configuration, Tera templates, Markdown content (sections via _index.md, pages via *.md), taxonomies, image processing, and deployment. Use for Zola project setup, Tera templating, _index.md structure, RSS/Atom feeds, syntax highlighting, or deployment to Netlify/Cloudflare/GitHub Pages/Vercel/Firebase. Also covers Zola+Astro hybrid architectures.",
+      "source": "./plugins/creating-zola-static-sites-plugin",
+      "strict": false,
+      "skills": [
+        "./plugins/creating-zola-static-sites-plugin/skills/creating-zola-static-sites"
+      ],
+      "commands": [
+        "./plugins/creating-zola-static-sites-plugin/commands/zola-new-site.md",
+        "./plugins/creating-zola-static-sites-plugin/commands/zola-deploy-plan.md"
+      ],
+      "agents": [
+        "./plugins/creating-zola-static-sites-plugin/agents/zola-keyword-watcher.md",
+        "./plugins/creating-zola-static-sites-plugin/agents/zola-deploy-signal.md"
+      ]
+    }
+  ]
+}
