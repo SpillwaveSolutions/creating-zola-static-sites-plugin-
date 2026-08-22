@@ -1,0 +1,16 @@
+{
+  "name": "creating-zola-static-sites-marketplace",
+  "version": "1.1.0",
+  "plugins": [
+    {
+      "name": "creating-zola-static-sites",
+      "source": "./plugins/creating-zola-static-sites-plugin",
+      "description": "Build static sites with Zola (Rust SSG): Tera templates, taxonomies, deploy.",
+      "version": "1.1.0",
+      "compatibility": {
+        "claude_plugin": true,
+        "zero_config": true
+      }
+    }
+  ]
+}

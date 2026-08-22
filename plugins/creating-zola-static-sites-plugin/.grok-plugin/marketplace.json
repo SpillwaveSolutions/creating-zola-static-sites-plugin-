@@ -1,0 +1,17 @@
+{
+  "name": "creating-zola-static-sites-marketplace",
+  "description": "Grok marketplace pin. Grok Build also loads Claude plugins zero-config.",
+  "version": "1.1.0",
+  "plugins": [
+    {
+      "name": "creating-zola-static-sites",
+      "source": ".",
+      "description": "Build static sites with Zola (Rust SSG): Tera templates, taxonomies, deploy.",
+      "version": "1.1.0",
+      "compatibility": {
+        "claude_plugin": true,
+        "zero_config": true
+      }
+    }
+  ]
+}

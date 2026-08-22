@@ -1,0 +1,9 @@
+{
+  "name": "creating-zola-static-sites",
+  "version": "1.1.0",
+  "description": "Build static sites with Zola (Rust SSG): Tera templates, taxonomies, deploy.",
+  "author": {
+    "name": "Rick Hightower"
+  },
+  "skills": "./plugins/creating-zola-static-sites-plugin/skills/"
+}
